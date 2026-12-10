@@ -1,0 +1,4 @@
+{"TXT-CF": {"when": {"fact": "counterparty.confirmed_fraud", "op": "eq", "value": true}, "decision": "DECLINE", "reason": "SOCIAL_ENGINEERING_SCAM", "freeze": false, "stop": true},
+ "TXT-DEC": {"when": {"fact": "event.amount", "op": "gte", "value": 50000}, "decision": "DECLINE", "reason": "ACCOUNT_TAKEOVER", "freeze": true, "stop": true},
+ "TXT-HOLD": {"when": {"fact": "event.amount", "op": "gte", "value": 1000}, "decision": "HOLD", "reason": "ACCOUNT_TAKEOVER", "freeze": false, "stop": false},
+ "TXT-OFF": {"when": {"all": []}, "decision": "DECLINE", "reason": "NONE", "freeze": false, "stop": true}}
