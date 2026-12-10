@@ -74,3 +74,10 @@ RULES_FIXTURE=tests/fixture_scenarios.json uvicorn app.main:app --port 8000   # 
 3. Environment: `GEMINI_API_KEY` (and `GROQ_API_KEY` as a backup), `PYTHON_VERSION` = `3.12.7`.
 4. After deploy, open `https://<your-service>.onrender.com/selftest` and check that it says `"all_ok": true`.
 5. Keep it awake: add a free UptimeRobot HTTP monitor on `/health` every 5 minutes.
+
+## Credits
+- Team AstreX: Prince Mahmud (leader, East West University), Ishaque Al Abdullah (BUET), Imtiaz Kayes (East West University), Ahnaf Azim Sadid (BUET).
+- Code written with the help of Claude (Anthropic), an AI assistant.
+- Rule compilation at runtime: Google Gemini API, with Groq as a backup.
+- Built with Python, FastAPI, Uvicorn and httpx; hosted on Render.
+- `app/night0.json` is the organizers' practice night (Night 0), used only for the self-test.
